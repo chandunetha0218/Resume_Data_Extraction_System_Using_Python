@@ -88,7 +88,18 @@ const ResumeTable = ({ refresh }) => {
                                 <td className="px-6 py-4">{resume.current_role}</td>
                                 <td className="px-6 py-4">{resume.current_company}</td>
                                 <td className="px-6 py-4">
-                                    <a href="#" className="font-medium text-blue-600 dark:text-blue-500 hover:underline">View</a>
+                                    {resume.file_path ? (
+                                        <a
+                                            href={`http://localhost:8000/files/${resume.file_path}`}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="font-medium text-blue-600 dark:text-blue-500 hover:underline"
+                                        >
+                                            View
+                                        </a>
+                                    ) : (
+                                        <span className="text-gray-400">NA</span>
+                                    )}
                                 </td>
                             </tr>
                         ))}

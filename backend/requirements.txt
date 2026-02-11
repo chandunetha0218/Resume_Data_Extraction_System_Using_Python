@@ -8,3 +8,8 @@ pdfplumber
 python-docx
 spacy
 aiofiles
+groq
+python-dotenv
+pdf2image
+pillow
+
